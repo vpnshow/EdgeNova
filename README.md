@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂边缘节点**
 >
-> [访问官网](https://eoht.net/serve/airport/edgenova) · [查看套餐与优惠](#edgenova-vpn-plans) · [查看线路与测速](#edgenova-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/edgenova" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#edgenova-vpn-plans) · [查看线路与测速](#edgenova-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：体验小包 ¥15/月、50GB/月；限时年付 ¥98/年、45GB/月，需一次支付全年费用。
 > - **服务方式**：IPLC、1 倍率、不限设备，支持通用订阅；另有 100GB、450GB 不限时总流量包，不按月重置。
