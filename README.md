@@ -1,6 +1,6 @@
 <a id="edgenova-vpn-review"></a>
 
-# 边缘节点(EdgeNova)VPN官网注册地址｜真实测速｜价格与套餐详解
+# 边缘节点机场（EdgeNova）VPN评测：官网入口、月付体验与不限时流量包
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/edgenova) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -9,7 +9,7 @@
 >
 > <a href="https://eoht.net/serve/airport/edgenova" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#edgenova-vpn-plans) · [查看线路与测速](#edgenova-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **入门方案**：体验小包 ¥15/月、50GB/月；限时年付 ¥98/年、45GB/月，需一次支付全年费用。
+> - **入门方案**：限时体验小包 ¥15/月、50GB/月；常规标准套餐 ¥22/月、120GB/月。限时年付 ¥98/年、45GB/月，一次付清。
 > - **服务方式**：IPLC、1 倍率、不限设备，支持通用订阅；另有 100GB、450GB 不限时总流量包，不按月重置。
 > - **专属优惠**：`eoht888` 享 8 折，**体验月付小包不参与**，其他套餐以结算为准。
 > - **公开优惠**：`xk808` 新客首次体验 8 折，不限时套餐参加；`VA888` 老客续费 8.5 折，限时 45 天，起止日期未列。
@@ -35,7 +35,7 @@
 
 - 原生 IP 节点支持 **Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu** 等流媒体；
 - 可用于 **ChatGPT、Copilot、Gemini、TikTok** 等服务；
-- 兼容 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket** 等客户端；
+- 通用订阅兼容 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket**，可[按设备查看客户端安装与导入教程](https://eoht.net/serve/antiwall/summary)。
 - 节点覆盖香港、台湾、日本、新加坡、美国、英国及其他页面所列地区。
 
 <a id="edgenova-vpn-plans"></a>
@@ -45,7 +45,7 @@
 > [!TIP]
 >
 > - **专属8折优惠码**：`eoht888`
-> - **专属码适用范围**：限时体验月付小包不参与；其他套餐使用专属码后的折扣及实付金额，以结算页为准。
+> - **专属码适用范围**：限时体验月付小包不参与；适用的年付套餐输入 `eoht888` 后，按年付标价再打 8 折。
 > - **新客首次体验 8 折优惠码**：`xk808`，**不限时套餐也参加**。
 > - **老客回馈续费 8.5 折优惠码**：`VA888`。公告标注**限时 45 天**，未列起止日期，使用前请确认活动是否仍有效。
 > - **老客推荐福利**：推荐新用户注册并付费，可领取 **7 天时长**；具体领取方式以商家说明为准。
@@ -118,7 +118,7 @@
 
 ### 边缘节点(EdgeNova)VPN优惠码适用于哪些套餐？
 
-专属优惠码 `eoht888` 享 8 折，限时体验月付小包不参与。新客首次体验码 `xk808` 为 8 折，不限时套餐也参加；老客回馈续费码 `VA888` 为 8.5 折，公告标注限时 45 天但未列起止日期。其他适用条件及与重置费用或周期优惠的叠加情况，以结算页为准。
+专属优惠码 `eoht888` 享 8 折，限时体验月付小包不参与。新客首次体验码 `xk808` 为 8 折，不限时套餐也参加；老客回馈续费码 `VA888` 为 8.5 折，公告标注限时 45 天但未列起止日期。选年付时可在年付标价上使用符合账户和套餐条件的优惠码。流量重置费用另计，用码条件以重置订单为准。
 
 <a id="edgenova-annual-and-one-time-plans"></a>
 
@@ -126,7 +126,7 @@
 
 限时年付一次支付 ¥98，每月提供 45GB 流量，另支持 ¥10 付费重置。永久不限时套餐一次购买 100GB 或 450GB 总额度，不按月自动刷新，适合低频使用或备用；需要补充流量时可按原价的 90% 手动重置。
 
-还可比较[星岛梦](https://eoht.net/serve/airport/xdm)和[宇宙云](https://eoht.net/serve/airport/yuzhou)，并查看[线路类型判断](https://eoht.net/serve/routes/determine-line-type)、[流媒体指南](https://eoht.net/streaming/summary)、[AI 使用指南](https://eoht.net/ai/summary)与[客户端教程](https://eoht.net/serve/antiwall/summary)。
+还可比较[星岛梦](https://eoht.net/serve/airport/xdm)和[宇宙云](https://eoht.net/serve/airport/yuzhou)，并查看[线路类型判断](https://eoht.net/serve/routes/determine-line-type)、[流媒体指南](https://eoht.net/streaming/summary)与[AI 使用指南](https://eoht.net/ai/summary)。
 
 [立即购买边缘节点套餐](https://eoht.net/serve/airport/edgenova)
 
